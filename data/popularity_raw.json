@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-10T03:09:43.469Z",
+  "generatedAt": "2026-12-14T03:10:17.560Z",
   "raw": {
     "ComfyUI": {
       "signals": {
         "github": {
-          "stars": 150682,
-          "forks": 18056,
-          "openIssues": 5801,
+          "stars": 151205,
+          "forks": 18165,
+          "openIssues": 5844,
           "commitCount90": 100,
-          "daysSinceRelease": 0
+          "daysSinceRelease": 4
         },
         "npm": null,
         "pypi": null
       },
-      "signalsRaw": 4.6466,
+      "signalsRaw": 4.6352,
       "signalsNorm": 100,
       "mpScore": 0,
       "freqScore": 0,
@@ -64,21 +64,21 @@
     "DreamStudio": {
       "signals": {
         "github": {
-          "stars": 2436,
+          "stars": 2437,
           "forks": 335,
           "openIssues": 57,
           "commitCount90": 0,
-          "daysSinceRelease": 945
+          "daysSinceRelease": 949
         },
         "npm": null,
         "pypi": null
       },
       "signalsRaw": 2.4372,
-      "signalsNorm": 52.45,
+      "signalsNorm": 52.58,
       "mpScore": 75.92592592592592,
       "freqScore": 10,
       "usersScore": 78.7628776601396,
-      "popularityScore": 76.17,
+      "popularityScore": 76.18,
       "isOpenSource": false
     },
     "Midjourney": {
@@ -154,8 +154,8 @@
     "AnimateDiff": {
       "signals": {
         "github": {
-          "stars": 12307,
-          "forks": 1115,
+          "stars": 12308,
+          "forks": 1117,
           "openIssues": 320,
           "commitCount90": 0,
           "daysSinceRelease": null
@@ -163,7 +163,7 @@
         "npm": null,
         "pypi": null
       },
-      "signalsRaw": 2.9113
+      "signalsRaw": 2.9114
     },
     "Stable Video Diffusion": {
       "signals": {
@@ -182,17 +182,17 @@
     "TabbyML": {
       "signals": {
         "github": {
-          "stars": 33943,
-          "forks": 1803,
+          "stars": 33934,
+          "forks": 1805,
           "openIssues": 355,
           "commitCount90": 0,
-          "daysSinceRelease": 318
+          "daysSinceRelease": 322
         },
         "npm": null,
         "pypi": null
       },
-      "signalsRaw": 3.2731,
-      "signalsNorm": 70.44,
+      "signalsRaw": 3.2724,
+      "signalsNorm": 70.6,
       "mpScore": 0,
       "freqScore": 0,
       "usersScore": 0,
@@ -203,16 +203,16 @@
       "signals": {
         "github": {
           "stars": 3905,
-          "forks": 480,
+          "forks": 479,
           "openIssues": 71,
           "commitCount90": 0,
-          "daysSinceRelease": 1443
+          "daysSinceRelease": 1447
         },
         "npm": null,
         "pypi": null
       },
-      "signalsRaw": 2.575,
-      "signalsNorm": 55.42,
+      "signalsRaw": 2.5748,
+      "signalsNorm": 55.55,
       "mpScore": 0,
       "freqScore": 0,
       "usersScore": 0,
@@ -222,39 +222,39 @@
     "Whisper (OpenAI)": {
       "signals": {
         "github": {
-          "stars": 114438,
-          "forks": 13860,
-          "openIssues": 194,
+          "stars": 114672,
+          "forks": 13896,
+          "openIssues": 199,
           "commitCount90": 0,
-          "daysSinceRelease": 532
+          "daysSinceRelease": 536
         },
         "npm": null,
         "pypi": null
       },
-      "signalsRaw": 3.6998
+      "signalsRaw": 3.7002
     },
     "Vosk": {
       "signals": {
         "github": {
-          "stars": 15311,
-          "forks": 1773,
-          "openIssues": 604,
-          "commitCount90": 5,
-          "daysSinceRelease": 962
+          "stars": 15322,
+          "forks": 1774,
+          "openIssues": 609,
+          "commitCount90": 6,
+          "daysSinceRelease": 966
         },
         "npm": null,
         "pypi": null
       },
-      "signalsRaw": 3.2575
+      "signalsRaw": 3.2777
     },
     "Coqui TTS": {
       "signals": {
         "github": {
-          "stars": 46333,
-          "forks": 6167,
-          "openIssues": 3,
+          "stars": 46337,
+          "forks": 6170,
+          "openIssues": 4,
           "commitCount90": 0,
-          "daysSinceRelease": 1093
+          "daysSinceRelease": 1097
         },
         "npm": null,
         "pypi": null
@@ -12334,7 +12334,7 @@
     },
     {
       "name": "DreamStudio",
-      "score": 76.17,
+      "score": 76.18,
       "rank": 15
     },
     {
